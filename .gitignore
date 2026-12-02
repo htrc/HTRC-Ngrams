@@ -32,6 +32,18 @@ local_pairtree_usage.py
 htids.txt
 input/
 
+# Large Hathifile dumps and generated monthly catch-up data
+hathi_full_*.txt
+hathi_full_*.txt.gz
+catchup/
+tmp/
+*.tmp
+
+# Local Hathifile and Ryan access-filter workflow
+scripts/create_monthly_hathifile_delta.py
+scripts/filter_in_copyright_volumes.py
+scripts/build_in_copyright_campaign_input.py
+
 # Local testing and scratch files
 test_local.py
 test_outputs/
